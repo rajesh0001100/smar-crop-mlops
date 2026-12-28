@@ -1,0 +1,6 @@
+{
+  "accuracy": 0.9931972789115646,
+  "f1_macro": 0.9932344078685542,
+  "rows": 2204,
+  "verified_feedback_rows": 4
+}

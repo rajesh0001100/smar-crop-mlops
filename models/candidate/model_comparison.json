@@ -1,0 +1,18 @@
+{
+  "test_rows": 440,
+  "verified_feedback_rows": 4,
+  "production": {
+    "accuracy": 0.9931818181818182,
+    "precision_macro": 0.9935064935064936,
+    "recall_macro": 0.993181818181818,
+    "f1_macro": 0.9931775541531639
+  },
+  "candidate": {
+    "accuracy": 0.9931818181818182,
+    "precision_macro": 0.9935064935064936,
+    "recall_macro": 0.993181818181818,
+    "f1_macro": 0.9931775541531639
+  },
+  "candidate_f1_improvement": 0.0,
+  "candidate_accuracy_improvement": 0.0
+}

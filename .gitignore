@@ -1,0 +1,41 @@
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environment
+.cropenv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# MLflow tracking data
+mlflow.db
+mlruns/
+mlartifacts/
+
+# Logs and generated reports
+*.log
+monitoring/reports/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Temporary files
+*.tmp
+*.bak
+# Local databases
+*.db
+*.db-shm
+*.db-wal
