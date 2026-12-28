@@ -29,3 +29,9 @@ jobs:
 
       - name: Run tests
         run: python -m pytest -q
+
+      - name: Build backend Docker image
+        run: docker build -f Dockerfile -t smart-crop-backend .
+
+      - name: Build frontend Docker image
+        run: docker build -f frontend/Dockerfile -t smart-crop-frontend .
